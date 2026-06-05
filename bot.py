@@ -4,7 +4,7 @@ from datetime import datetime, timedelta
 from aiogram import Bot, Dispatcher, F
 from aiogram.types import Message, CallbackQuery, InlineKeyboardMarkup, InlineKeyboardButton
 
-BOT_TOKEN = "PASTE_NEW_TOKEN_HERE"
+BOT_TOKEN = "8571308851:AAHLvJYGXIfCbiYrrGJKGVCzI09XHeTQwlI"
 
 CHAT_ID = -1002360529455
 THREAD_ID_A = 3
