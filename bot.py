@@ -2,15 +2,16 @@ import os
 import asyncio
 import sqlite3
 from datetime import datetime, timedelta
+
 from aiogram import Bot, Dispatcher, F
+from aiogram.types import (
+    Message,
+    CallbackQuery,
+    InlineKeyboardMarkup,
+    InlineKeyboardButton
+)
 
 BOT_TOKEN = os.getenv("BOT_TOKEN")
-
-if not BOT_TOKEN:
-    raise ValueError("BOT_TOKEN не найден в переменных окружения")
-
-bot = Bot(BOT_TOKEN)
-dp = Dispatcher()
 
 CHAT_ID = -1002360529455
 THREAD_ID_A = 3
